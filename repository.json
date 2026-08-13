@@ -1,0 +1,12 @@
+{
+  "repository": "log-sift",
+  "title": "Log Sift",
+  "description": "Локальная сводка уровней логов с маскированием токенов и паролей в отчёте.",
+  "topics": [
+    "logs",
+    "security",
+    "nodejs",
+    "cli",
+    "observability"
+  ]
+}

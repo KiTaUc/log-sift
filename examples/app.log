@@ -1,0 +1,4 @@
+INFO started
+WARN retry
+ERROR token=abcd123456789
+ERROR password=hunter2

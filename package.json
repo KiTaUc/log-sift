@@ -1,0 +1,13 @@
+{
+  "name": "log-sift",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "log-sift": "src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/index.mjs"
+  },
+  "license": "MIT"
+}
